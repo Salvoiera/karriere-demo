@@ -282,6 +282,10 @@
   .team-roster .team-roster__card, .team-roster .team-roster__card *, .team-roster .team-roster__card::after { transition-duration: 1ms !important; }
 }
 
+/* FAQ: Liste in der Antwort (Laborleitung), Stand 07.12.2026 */
+.faq-accordion__a ul { margin: 0.75rem 0 0; padding-left: 1.25rem; list-style: disc; display: grid; gap: 0.5rem; }
+.faq-accordion__a li::marker { color: var(--c-cta); }
+
 /* === CORE ====================================================== */
 /* ==========================================================================
    BASE · geteilte Primitives für alle Komponenten
@@ -2048,12 +2052,11 @@ a:hover { color: var(--c-ink); }
     </figure>
     <div class="feature-split__copy reveal" style="--reveal-delay:.1s">
       <p class="eyebrow">Deine Aufgaben</p>
-      <h2 id="arbeit-title">Digital und analog, so wie der Fall es braucht</h2>
-      <p class="feature-split__lead">Du arbeitest am gesamten zahntechnischen Spektrum, mit moderner Ausstattung in klimatisierten Räumen.</p>
+      <h2 id="arbeit-title">Du führst das Labor und sitzt selbst am Platz</h2>
+      <p class="feature-split__lead">Du planst im Labor mit, aber deine Hauptaufgabe ist die Technik. Du arbeitest an den Fällen, die einen Meister brauchen.</p>
       <ul class="feature-split__list">
-        <li>Hochwertige Arbeiten mit Schwerpunkt Edelmetall, Kombitechnik und Keramik</li>
-        <li>Digitale Technologien und klassische analoge Verfahren</li>
-        <li>Moderner Workflow, digital und konventionell</li>
+        <li>Du entscheidest, was besser ist: digital, wo es schneller und präziser ist, analog, wo die Hand besser ist.</li>
+        <li>Farbnahme und Einprobe direkt am Patienten, im selben Haus.</li>
       </ul>
     </div>
   </div>
@@ -2066,12 +2069,12 @@ a:hover { color: var(--c-ink); }
     </figure>
     <div class="feature-split__copy reveal" style="--reveal-delay:.1s">
       <p class="eyebrow">Dein Alltag</p>
-      <h2 id="alltag-title">Präzision im Team, auf Augenhöhe</h2>
-      <p class="feature-split__lead">Sechs Zahntechniker und eine Auszubildende arbeiten Hand in Hand, und du bringst deine Ideen für das Labor mit ein.</p>
+      <h2 id="alltag-title">Ein Labor, ein Auftraggeber, kurze Wege</h2>
+      <p class="feature-split__lead">Kein Kurier und keine dreißig Praxen, die gleichzeitig drängeln. Deine Zahnärzte sitzen im selben Haus.</p>
       <ul class="feature-split__list">
-        <li>Qualitätskontrolle und Präzisionsarbeit auf höchstem Niveau</li>
-        <li>Optimierungsprozesse im Labor aktiv mitgestalten</li>
-        <li>Direkte Zusammenarbeit mit Patienten und Zahnärzteteam</li>
+        <li>Du übernimmst ein eingespieltes Team aus sechs Zahntechnikern und einer Auszubildenden. Du musst kein Labor erst aufbauen.</li>
+        <li>Du trägst Meisterverantwortung, aber kein Unternehmerrisiko: keine Kredite für Geräte, keine Kundenakquise.</li>
+        <li>Für Fortbildungen stellen wir dich frei und zahlen deinen Lohn weiter.</li>
       </ul>
     </div>
   </div>
@@ -2257,11 +2260,11 @@ a:hover { color: var(--c-ink); }
     <div class="faq-accordion__list reveal">
       <details class="faq-accordion__item">
         <summary class="faq-accordion__q">Was verdiene ich als Zahntechnikermeister?</summary>
-        <div class="faq-accordion__a faq-accordion__a--todo"><p>Platzhalter: Gehaltsrahmen und Zusatzleistungen, Antwort der Praxis offen.</p></div>
+        <div class="faq-accordion__a"><p>Die Bezahlung ist gut, und eine Gewinnbeteiligung ist möglich. Die Details besprechen wir persönlich mit dir.</p></div>
       </details>
       <details class="faq-accordion__item">
         <summary class="faq-accordion__q">Wie sehen die Arbeitszeiten aus?</summary>
-        <div class="faq-accordion__a"><p>Vollzeit. Teilzeit ist nach Absprache möglich.</p><p class="faq-accordion__todo-inline">Platzhalter: Wochenstunden und Arbeitszeiten, Antwort der Praxis offen.</p></div>
+        <div class="faq-accordion__a"><p>Vollzeit, das sind 40 Stunden pro Woche. Teilzeit ist nach Absprache möglich. Die Arbeitszeiten klären wir individuell mit dir, da sind wir meist flexibel.</p></div>
       </details>
       <details class="faq-accordion__item">
         <summary class="faq-accordion__q">Wie läuft das mit dem Urlaub?</summary>
@@ -2271,7 +2274,17 @@ a:hover { color: var(--c-ink); }
       </details>
       <details class="faq-accordion__item">
         <summary class="faq-accordion__q">Was heißt hier Laborleitung?</summary>
-        <div class="faq-accordion__a"><p>Als Laborleitung teilst du die Arbeiten im Labor ein und verantwortest die Qualitätskontrolle. Du leitest das Labor fachlich und gestaltest es mit.</p></div>
+        <div class="faq-accordion__a">
+          <p>Unsere Praxis wirbt mit einem meistergeführten Labor im Haus. Der Meister dieses Labors bist du.</p>
+          <ul>
+            <li>Du teilst die Arbeiten ein. Jede Arbeit landet bei dem, der sie am besten kann, und alles ist zum Termin fertig.</li>
+            <li>Du sorgst dafür, dass alles auf Meisterniveau ist, und kontrollierst Passung, Okklusion, Kontaktpunkte und Farbe.</li>
+            <li>Du bringst dein Team weiter. Du siehst, wer bei Keramik stark ist und wer bei Kombiarbeiten noch Schliff braucht, und setzt die Leute entsprechend ein.</li>
+            <li>Du kümmerst dich um das Team und die Urlaubszeiten.</li>
+            <li>Du bist der Ansprechpartner der Zahnärzte. Rückfragen klärst du direkt am Modell oder am Patienten, nicht über drei Telefonate.</li>
+            <li>Du bestimmst mit, wohin das Labor geht: welche Geräte kommen, was digital läuft und was analog bleibt.</li>
+          </ul>
+        </div>
       </details>
       <details class="faq-accordion__item">
         <summary class="faq-accordion__q">Gibt es Fortbildungen?</summary>
